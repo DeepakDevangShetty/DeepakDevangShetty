@@ -92,13 +92,10 @@ These are from my university days, several of them built at hackathons.
 <div align="center">
 
 <a href="https://github.com/DeepakDevangShetty">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DeepakDevangShetty&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeepakDevangShetty&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </a>
 
-<a href="https://github.com/DeepakDevangShetty">
-  <img src="https://streak-stats.demolab.com?user=DeepakDevangShetty&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</a>
+<img src="./profile-stats.svg" alt="Contribution totals and streaks" />
 
 </div>
 

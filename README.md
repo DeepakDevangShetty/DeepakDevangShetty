@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://github.com/DeepakDevangShetty">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;Computer+Vision+%26+ML+Engineer;Automation+and+API+Builder;Always+learning+something+new" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;Software+Engineer;Computer+Vision+%26+ML;Automation+and+API+Builder;Always+learning+something+new" alt="Typing headline" />
 </a>
 
-CSE (AI & ML) at Presidency University, Bengaluru. I build computer vision models, automation pipelines and web apps, mostly through hackathons and side projects.
+Software engineer working on computer vision, automation and APIs. I studied CSE (AI & ML) at Presidency University, Bengaluru, and the projects below are from my time there, mostly built at hackathons.
 
-<a href="https://www.linkedin.com/in/deepak-t-b-620983260"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/deepak-tb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:deepakdevangshetty@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://PORTFOLIO-URL-GOES-HERE"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 

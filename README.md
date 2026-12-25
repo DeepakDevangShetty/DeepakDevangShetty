@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/DeepakDevangShetty">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;Software+Engineer;Computer+Vision+%26+ML;Agentic+AI+%26+MCP;AI+Automation;Always+learning+something+new" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;Software+Engineer;Computer+Vision+%26+ML;Agentic+AI+%26+MCP;Claude+Code+%26+AI+Automation;Always+learning+something+new" alt="Typing headline" />
 </a>
 
 Software engineer working on computer vision, agentic AI, MCP and AI automation. I studied CSE (AI & ML) at Presidency University, Bengaluru, and the projects below are from my time there, mostly built at hackathons.
@@ -36,6 +36,7 @@ Software engineer working on computer vision, agentic AI, MCP and AI automation.
 
 **AI agents and automation**
 
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
 ![AI Automation](https://img.shields.io/badge/AI_Automation-0EA5E9?style=for-the-badge&logo=zapier&logoColor=white)

@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/DeepakDevangShetty">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;Software+Engineer;Computer+Vision+%26+ML;Agentic+AI+%26+MCP;Claude+Code+%26+AI+Automation;Always+learning+something+new" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Deepak+T+B;AI+Automation+Specialist;Computer+Vision+%26+Deep+Learning;Agentic+AI+%26+MCP;Claude+Code+%26+AI+Automation;Always+learning+something+new" alt="Typing headline" />
 </a>
 
-Software engineer working on computer vision, agentic AI, MCP and AI automation. I studied CSE (AI & ML) at Presidency University, Bengaluru, and the projects below are from my time there, mostly built at hackathons.
+**AI Automation Specialist at Creator Chart, Bengaluru.** I build AI-driven systems, mostly agentic automations that connect content, data and creator workflows across LinkedIn, Instagram and Substack. Computer vision and deep learning are what I keep coming back to.
 
 <a href="https://www.linkedin.com/in/deepak-tb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:deepakdevangshetty@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -18,6 +18,21 @@ Software engineer working on computer vision, agentic AI, MCP and AI automation.
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
   <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="100%" />
 </picture>
+
+## Experience
+
+**AI Automation Specialist**, Creator Chart (Jul 2026 to present)<br />
+Designing scalable internal systems and agentic AI automations for content, data and creator workflows. I joined as an intern in January 2026.
+
+**AI/ML Researcher**, Vikasana, part-time (Dec 2023 to May 2026)<br />
+LLMOps and system integration alongside my degree.
+
+**Marketing Operations Intern**, Under25 (Dec 2023 to Mar 2024)
+
+## Education
+
+**Bachelor's degree in Artificial Intelligence**, Presidency University, Bangalore (2022 to 2026)<br />
+ATAL Academy development programme in Natural Language Processing, AICTE (2024)
 
 ## Tech I work with
 
@@ -62,6 +77,8 @@ Software engineer working on computer vision, agentic AI, MCP and AI automation.
 </div>
 
 ## Projects
+
+These are from my university days, several of them built at hackathons.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
